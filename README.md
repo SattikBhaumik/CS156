@@ -221,9 +221,7 @@ Principal component analysis (PCA) as a dimensionality-reduction method.
 
 ## Assignments
 
-The course has three pipeline assignments with one core task: build a machine-learning pipeline on data from my own digital archive. My topic is **exoplanets detected with the transit method**.
-
-<!-- TODO: link each assignment folder and add a one-line summary per assignment. -->
+The course has three pipeline assignments with one core task: build a machine-learning pipeline on data from my own digital archive. My topic across the three pipelines focuses on training model and comparing them on **exoplanets detection and characteristics prediction with the transit photometry method**.
 
 ## Credits
 
